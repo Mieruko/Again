@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/index.css">
+    <!-- CSS của GLightbox -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <title>Document</title>
+</head>
+
+<body>
+    <nav class="Navbar">
+        <div class="Navbar__logo">Cơm Hà Nội</div>
+        <ul class="Navbar__links">
+            <li class="Navbar__item"><a href="index.html" class="Navbar__link">Trang chủ</a></li>
+            <li class="Navbar__item"><a href="dashboard/thuc-don.html" class="Navbar__link">Thực Đơn</a></li>
+            <li class="Navbar__item"><a href="dashboard/dat-ban.html" class="Navbar__link">Đặt Bàn</a></li>
+            <li class="Navbar__item"><a href="dashboard/lien-he.html" class="Navbar__link">Liên hệ</a></li>
+            <li class="Navbar__item"><a href="dashboard/dang-nhap.html" class="Navbar__link">Đăng Nhập</a></li>
+        </ul>
+    </nav>
+    <main id="main" class="full">
+        <div id="page-content">
+            <section class="hero">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <h2>VỀ CHÚNG TÔI</h2>
+                    <p>Nhà hàng Cơm Hà Nội</p>
+                </div>
+            </section>
+            <section class="gioi-thieu">
+                <div class="container">
+                    <div class="content">
+                        <h2>Cơm Hà Nội – Cơm ngon tròn vị</h2>
+                        <h3>Chúng tôi tự hào mang đến cho bạn những món ăn truyền thống Việt Nam với hương vị đích thực.
+                        </h3>
+                        <p><strong>Tại Cơm Hà Nội</strong>, triết lý của chúng tôi rất đơn giản: chia sẻ hương vị và văn
+                            hóa
+                            thưởng
+                            thức cơm Việt tới tất cả
+                            mọi người. Chúng tôi làm điều này bằng việc sử dụng nguồn nguyên liệu tươi sạch nhất, và chế
+                            biến
+                            chúng qua
+                            đôi tay của những người đầu bếp tận tâm.
+                        </p>
+                        <p>
+                            Không gian tại nhà hàng cơm Hà Nội được lấy cảm hứng từ những giá trị truyền thống của Việt
+                            Nam
+                            kết
+                            hợp với
+                            những thứ hiện đại để tạo nên một cảm giác xưa cũ kết hợp cùng những thứ mới mẻ.
+                            Với chủ đạo là gỗ và cây, những thứ gắn liền nhất với thiên nhiên sẽ khiến trải nghiệm dùng
+                            bữa
+                            thực
+                            sự khác
+                            biệt!</p>
+                    </div>
+                    <section class="image-section">
+                        <div class="image-grid">
+                            <img src="img/gioi-thieu-1.jpg" class="active" alt="Image 1">
+                            <img src="img/gioi-thieu-2.jpg" alt="Image 2">
+                            <img src="img/gioi-thieu-3.jpg" alt="Image 3">
+                            <img src="img/gioi-thieu-4.jpg" alt="Image 4">
+                        </div>
+
+                        <div class="dots">
+                            <span class="dot active" onclick="currentSlide(0)"></span>
+                            <span class="dot" onclick="currentSlide(1)"></span>
+                            <span class="dot" onclick="currentSlide(2)"></span>
+                            <span class="dot" onclick="currentSlide(3)"></span>
+                        </div>
+                    </section>
+                    <script src="js/index.js"></script>
+                </div>
+            </section>
+
+            <section class="gallery-section">
+                <h2 class="gallery-title">NHÀ HÀNG CƠM HÀ NỘI</h2>
+                <div class="gallery-grid">
+                    <a href="img/gioi-thieu-1.jpg" class="glightbox" data-gallery="vi-an"
+                        data-title="Không gian bên ngoài">
+                        <img src="img/gioi-thieu-1.jpg" alt="Ảnh 1">
+                    </a>
+                    <a href="img/gioi-thieu-2.jpg" class="glightbox" data-gallery="vi-an" data-title="Lối vào nhà hàng">
+                        <img src="img/gioi-thieu-2.jpg" alt="Ảnh 2">
+                    </a>
+                    <a href="img/nha-hang-1.jpg" class="glightbox" data-gallery="vi-an" data-title="Khu vực ăn uống">
+                        <img src="img/nha-hang-1.jpg" alt="Ảnh 3">
+                    </a>
+                    <a href="img/nha-hang-2.jpg" class="glightbox" data-gallery="vi-an" data-title="Thực khách vui vẻ">
+                        <img src="img/nha-hang-2.jpg" alt="Ảnh 4">
+                    </a>
+                    <a href="img/nha-hang-3.jpg" class="glightbox" data-gallery="vi-an" data-title="Không gian ấm cúng">
+                        <img src="img/nha-hang-3.jpg" alt="Ảnh 5">
+                    </a>
+                    <a href="img/nha-hang-4.jpg" class="glightbox" data-gallery="vi-an" data-title="Phòng riêng">
+                        <img src="img/nha-hang-4.jpg" alt="Ảnh 6">
+                    </a>
+                    <a href="img/nha-hang-5.jpg" class="glightbox" data-gallery="vi-an" data-title="Quầy bar">
+                        <img src="img/nha-hang-5.jpg" alt="Ảnh 7">
+                    </a>
+                    <a href="img/nha-hang-6.jpg" class="glightbox" data-gallery="vi-an" data-title="Khu vực chờ">
+                        <img src="img/nha-hang-6.jpg" alt="Ảnh 8">
+                    </a>
+                </div>
+                <p class="gallery-note">Quý khách vui lòng click ảnh để xem rõ chi tiết hơn</p>
+            </section>
+        </div>
+        
+        <section class="footer">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>Liên hệ với chúng tôi</h3>
+                    <p>Cơ sở 1: 123 Đường ABC, Quận XYZ, Thành phố HCM</p>
+                    <p>Điện thoại: (0123) 456-876</p>
+                    <p>Cơ sở 2: 456 Đường DEF, Quận UVW, Thành phố HCM</p>
+                    <p>Điện thoại: (0123) 456-789</p>
+                    <p>Email: contact@comhanoi.com</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Giờ mở cửa</h3>
+                    <p>Sáng: 10h - 14h<br>Chiều: 18h - 22h<br>Tất cả các ngày trong tuần</p>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Mạng xã hội</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>Copyright © 2025 <strong>Cơm Hà Nội – Cơm ngon tròn vị</strong>. All rights reserved.</p>
+                <p><a href="#">Bảo mật thông tin</a> | <a href="#">Liên hệ</a></p>
+            </div>
+
+            </div>
+        </section>
+
+        <!-- JS của GLightbox -->
+        <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+
+        <script>
+            const lightbox = GLightbox({
+                touchNavigation: true,
+                loop: true,
+                zoomable: true,
+                autoplayVideos: false,
+                moreText: 'Xem thêm',
+                slideEffect: 'fade',
+                preload: true,
+                openEffect: 'zoom',
+                closeEffect: 'fade',
+                plyr: {
+                    css: 'https://cdn.plyr.io/3.6.8/plyr.css',
+                    js: 'https://cdn.plyr.io/3.6.8/plyr.js'
+                },
+            });
+        </script>
+        <script src="js/main.js"></script>
+    </main>
+</body>
+
+</html>

@@ -1,0 +1,180 @@
+/* --- Bố cục chính --- */
+main {
+  max-width: 1100px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 24px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* --- Tiêu đề trang --- */
+main h1 {
+  text-align: center;
+  color: #7a3e00;
+  margin-bottom: 20px;
+}
+
+/* --- Header bảng --- */
+.employee-header {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 2fr 1fr;
+  background: #a55d00;
+  color: white;
+  font-weight: 600;
+  padding: 10px 12px;
+  border-radius: 6px 6px 0 0;
+}
+
+/* --- Danh sách nhân viên --- */
+.employee-list {
+  border: 1px solid #ddd;
+  border-top: none;
+  border-radius: 0 0 6px 6px;
+  overflow: hidden;
+}
+
+/* --- Một dòng nhân viên --- */
+.employee-item {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 2fr 1fr;
+  align-items: center;
+  padding: 10px 12px;
+  border-bottom: 1px solid #eee;
+  transition: background 0.2s;
+}
+
+.employee-item:hover {
+  background: #fff9f3;
+}
+
+/* --- Các cột --- */
+.employee-item div {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* --- Nút thao tác --- */
+.employee-item button {
+  background: #a55d00;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.employee-item button:hover {
+  background: #c36f00;
+}
+
+.employee-actions {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.employee-actions button {
+  background: #a55d00;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.employee-actions button:hover {
+  background: #c36f00;
+}
+/* --- Modal nền mờ --- */
+#employee-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1000;
+  align-items: center;
+  justify-content: center;
+}
+
+/* --- Hộp modal --- */
+#employee-modal .modal-content {
+  background: #fff;
+  padding: 24px;
+  border-radius: 12px;
+  width: 400px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 0.25s ease;
+}
+
+/* --- Tiêu đề --- */
+#employee-modal h3 {
+  text-align: center;
+  color: #a55d00;
+  margin-bottom: 16px;
+}
+
+/* --- Form input --- */
+#employee-form label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 4px;
+  display: block;
+}
+
+#employee-form input,
+#employee-form select {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  margin-bottom: 12px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+#employee-form input:focus,
+#employee-form select:focus {
+  border-color: #a55d00;
+  box-shadow: 0 0 3px rgba(165, 93, 0, 0.3);
+  outline: none;
+}
+
+/* --- Các nút trong modal --- */
+#employee-form button {
+  padding: 8px 16px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#employee-save {
+  background: #a55d00;
+  color: white;
+  margin-left: 6px;
+}
+
+#employee-save:hover {
+  background: #c36f00;
+}
+
+#employee-cancel {
+  background: #ccc;
+  color: #222;
+}
+
+#employee-cancel:hover {
+  background: #bbb;
+}
+
+/* --- Animation xuất hiện --- */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

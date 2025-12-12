@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/nav-footer.css">
+    <link rel="stylesheet" href="../css/thuc-don.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <nav class="Navbar">
+        <div class="Navbar__logo">Cơm Hà Nội</div>
+        <ul class="Navbar__links">
+            <li class="Navbar__item"><a href="../index.html" class="Navbar__link">Trang chủ</a></li>
+            <li class="Navbar__item"><a href="../dashboard/thuc-don.html" class="Navbar__link">Thực Đơn</a></li>
+            <li class="Navbar__item"><a href="../dashboard/dat-ban.html" class="Navbar__link">Đặt Bàn</a></li>
+            <li class="Navbar__item"><a href="../dashboard/lien-he.html" class="Navbar__link">Liên hệ</a></li>
+            <li class="Navbar__item"><a href="../dashboard/dang-nhap.html" class="Navbar__link">Đăng Nhập</a></li>
+        </ul>
+    </nav>
+
+    <div class="page-content">
+        <section class="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h2>THỰC ĐƠN</h2>
+            </div>
+        </section>
+
+        <section class="gallery-section">
+            <div class="gallery-grid">
+                <a href="../img/MENU-1.jpg" class="glightbox" data-gallery="vi-an" data-title="">
+                    <img src="../img/MENU-1.jpg" alt="Ảnh 1">
+                </a>
+                <a href="../img/MENU-2.jpg" class="glightbox" data-gallery="vi-an" data-title="">
+                    <img src="../img/MENU-2.jpg" alt="Ảnh 2">
+                </a>
+                <a href="../img/MENU-3.jpg" class="glightbox" data-gallery="vi-an" data-title="">
+                    <img src="../img/MENU-3.jpg" alt="Ảnh 3">
+                </a>
+                <a href="../img/MENU-4.jpg" class="glightbox" data-gallery="vi-an" data-title="">
+                    <img src="../img/MENU-4.jpg" alt="Ảnh 4">
+                </a>
+                <a href="../img/MENU-5.jpg" class="glightbox" data-gallery="vi-an" data-title="">
+                    <img src="../img/MENU-5.jpg" alt="Ảnh 5">
+                </a>
+                <a href="../img/MENU-6.jpg" class="glightbox" data-gallery="vi-an" data-title="">
+                    <img src="../img/MENU-6.jpg" alt="Ảnh 6">
+                </a>
+            </div>
+        </section>
+    </div>
+
+    <section class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Liên hệ với chúng tôi</h3>
+                <p>Cơ sở 1: 123 Đường ABC, Quận XYZ, Thành phố HCM</p>
+                <p>Điện thoại: (0123) 456-876</p>
+                <p>Cơ sở 2: 456 Đường DEF, Quận UVW, Thành phố HCM</p>
+                <p>Điện thoại: (0123) 456-789</p>
+                <p>Email: contact@comhanoi.com</p>
+            </div>
+            <div class="footer-col">
+                <h3>Giờ mở cửa</h3>
+                <p>Sáng: 10h - 14h<br>Chiều: 18h - 22h<br>Tất cả các ngày trong tuần</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Mạng xã hội</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>Copyright © 2025 <strong>Cơm Hà Nội – Cơm ngon tròn vị</strong>. All rights reserved.</p>
+            <p><a href="#">Bảo mật thông tin</a> | <a href="#">Liên hệ</a></p>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+
+    <script>
+        const lightbox = GLightbox({
+            touchNavigation: true,
+            loop: true,
+            zoomable: true,
+            autoplayVideos: false,
+            moreText: 'Xem thêm',
+            slideEffect: 'fade',
+            preload: true,
+            openEffect: 'zoom',
+            closeEffect: 'fade',
+            plyr: {
+                css: 'https://cdn.plyr.io/3.6.8/plyr.css',
+                js: 'https://cdn.plyr.io/3.6.8/plyr.js'
+            },
+        });
+    </script>
+</body>
+
+</html>

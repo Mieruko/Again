@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý Bàn Ăn - Cơm Hà Nội</title>
+    <link rel="stylesheet" href="../assets/css/_variables.css">
+    <link rel="stylesheet" href="../assets/css/global.css">
+    <link rel="stylesheet" href="../assets/css/navbar.css">
+    <link rel="stylesheet" href="../assets/css/ban-an.css">
+</head>
+
+<body>
+    <nav class="Navbar">
+        <div class="Navbar__logo">Cơm Hà Nội</div>
+        <ul class="Navbar__links">
+            <li class="Navbar__item"><a href="ban-an.html" class="Navbar__link">Bàn Ăn</a></li>
+            <li class="Navbar__item"><a href="thuc-don.html" class="Navbar__link">Thực Đơn</a></li>
+            <li class="Navbar__item"><a href="hoa-don.html" class="Navbar__link">Hóa Đơn</a></li>
+            <li class="Navbar__item"><a href="khach-hang.html" class="Navbar__link">Khách Hàng</a></li>
+            <li class="Navbar__item"><a href="nhan-vien.html" class="Navbar__link">Nhân Viên</a></li>
+            <li class="Navbar__item"><a href="bao-cao.html" class="Navbar__link">Báo Cáo</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Quản Lý Bàn Ăn</h1>
+        <div class="pos-layout">
+            <!-- Cột trái: danh sách bàn -->
+            <div class="pos-left">
+                <h2>Danh sách bàn ăn</h2>
+                <div id="ban-an-container"></div>
+            </div>
+
+            <!-- Cột phải: thông tin bàn + nút chức năng -->
+            <div class="pos-right">
+                <h2 id="ban-title">Chưa chọn bàn</h2>
+                <div id="ban-info" class="ban-info"></div>
+
+                <div class="ban-actions">
+                    <button class="btn-action" id="btn-info">Xem thông tin bàn</button>
+                    <button class="btn-action" id="btn-order">Đặt món</button>
+                </div>
+            </div>
+
+            <!-- Modal đặt món -->
+            <div id="order-modal" class="modal hidden">
+                <div class="modal-content">
+                    <span class="close-button" id="close-order-modal">&times;</span>
+                    <h2>Đặt món cho bàn <span id="order-table-name"></span></h2>
+                    <div id="menu-items-container">
+                        <!-- Danh sách món ăn sẽ được tải ở đây -->
+                    </div>
+                    <button id="submit-order" class="btn-action">Xác nhận đặt món</button>
+                </div>
+            </div>
+
+            <!-- Modal hiển thị hóa đơn -->
+            <div id="invoice-modal" class="modal hidden">
+                <div class="modal-content">
+                    <span class="close-button" id="close-invoice-modal">&times;</span>
+                    <h2>Hóa đơn <span id="invoice-number"></span></h2>
+                    <div id="invoice-info">
+                        <p><b>Bàn:</b> <span id="invoice-table"></span></p>
+                        <p><b>Ngày:</b> <span id="invoice-date"></span></p>
+                    </div>
+                    <div id="invoice-items-container">
+                        <!-- Items here -->
+                    </div>
+                    <div id="invoice-total"><b>Tổng:</b> <span id="invoice-total-value"></span></div>
+                </div>
+            </div>
+
+            <!-- Toast container -->
+            <div id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+        </div>
+        <script src="../assets/js/ban-an.js"></script>
+    </main>
+</body>
+
+</html>

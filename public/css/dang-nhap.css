@@ -1,0 +1,138 @@
+
+
+/* ====== Form Container ====== */
+.login-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 0;
+}
+
+.login-container {
+  background-color: #fffdfa;
+  border-radius: 20px;
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.1);
+  padding: 40px 50px;
+  width: 400px;
+  max-width: 90%;
+  transition: all 0.3s ease;
+}
+
+/* ====== Tiêu đề ====== */
+.login-container h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #4b2e1e;
+  text-align: center;
+  margin-bottom: 25px;
+  text-transform: uppercase;
+}
+
+/* ====== Input ====== */
+.login-form,
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.login-form label,
+.register-form label {
+  font-weight: 500;
+  font-size: 15px;
+}
+
+.login-form input,
+.register-form input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #d9c6a5;
+  border-radius: 10px;
+  background-color: #fff;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.login-form input:focus,
+.register-form input:focus {
+  border-color: #4b2e1e;
+}
+
+/* ====== Button ====== */
+button[type="submit"] {
+  background-color: #4b2e1e;
+  color: #fff;
+  border: none;
+  padding: 13px 0;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+
+button[type="submit"]:hover {
+  background-color: #5e3b25;
+  transform: translateY(-2px);
+}
+
+/* ====== Link chuyển đổi ====== */
+.register-link {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 15px;
+}
+
+.register-link a {
+  color: #5c2b1c;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.register-link a:hover {
+  color: #8c4a2f;
+  text-decoration: underline;
+}
+
+/* ====== Hiệu ứng chuyển đổi ====== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.register-form {
+  animation: fadeIn 0.5s ease;
+}
+
+.logged-in-box {
+  text-align: center;
+  padding: 30px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.logout-btn {
+  margin-top: 15px;
+  background: #e74c3c;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.logout-btn:hover {
+  background: #c0392b;
+}

@@ -1,0 +1,132 @@
+/* ==== BỐ CỤC CHUNG ==== */
+.booking-section {
+  background-color: #f7f1e8; /* màu nền giấy */
+  padding: 50px 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+.booking-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.booking-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px 30px;
+  background-color: rgba(255, 255, 255, 0.7);
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* ==== TIÊU ĐỀ ==== */
+.booking-form h3 {
+  grid-column: 1 / -1;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 26px;
+  color: #4b2e1e;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+/* ==== LABEL + INPUT ==== */
+.booking-form label {
+  font-weight: 600;
+  color: #5a3e2b;
+  font-size: 15px;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d9c6a5;
+  border-radius: 8px;
+  font-size: 15px;
+  background-color: #fffdfa;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.booking-form input:focus,
+.booking-form textarea:focus,
+.booking-form select:focus {
+  outline: none;
+  border-color: #b97a57;
+  box-shadow: 0 0 0 3px rgba(185, 122, 87, 0.2);
+}
+
+/* ==== TEXTAREA ==== */
+.booking-form textarea {
+  grid-column: 1 / -1;
+  resize: vertical;
+}
+
+/* ==== NÚT GỬI ==== */
+.booking-form button {
+  grid-column: 1 / -1;
+  justify-self: center;
+  background-color: #4b2e1e;
+  color: #fff;
+  border: none;
+  padding: 14px 50px;
+  border-radius: 50px;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+  position: relative;
+}
+
+.booking-form button:hover {
+  background-color: #5f3b26;
+  transform: translateY(-2px);
+}
+
+/* ==== GHI CHÚ ==== */
+.note {
+  background-color: #f3e9dc;
+  padding: 30px 0;
+  text-align: center;
+  font-family: 'Roboto', sans-serif;
+}
+
+.note-container {
+  max-width: 800px;
+  margin: 0 auto;
+  color: #4b2e1e;
+}
+
+.note-container h3 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 24px;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+.note-container ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.note-container li {
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+
+/* ==== RESPONSIVE ==== */
+@media (max-width: 768px) {
+  .booking-form {
+    grid-template-columns: 1fr;
+    padding: 25px;
+  }
+}

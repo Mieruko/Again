@@ -1,0 +1,180 @@
+/* ===============================
+   🌸 GLOBAL STYLES - Cơm Hà Nội
+   (Áp dụng cho toàn bộ hệ thống)
+=============================== */
+
+/* Import biến toàn cục */
+@import url('./_variables.css');
+
+/* ===== Reset & Layout ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+}
+
+main {
+  margin-top: 64px; /* đúng bằng height của Navbar */
+  padding: 20px;
+}
+
+body {
+  font-family: var(--font-family, 'Poppins', sans-serif);
+  background: linear-gradient(180deg, #fffdf9 0%, #f8f5f2 100%);
+  color: var(--text-color, #333);
+  line-height: 1.45;
+}
+
+/* Container chuẩn */
+.container {
+  max-width: var(--container-width, 1200px);
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+/* ===== Cards ===== */
+.card {
+  background: var(--surface, #fff);
+  border-radius: var(--card-radius, 10px);
+  padding: 14px;
+  box-shadow: var(--shadow, 0 4px 8px rgba(0,0,0,0.06));
+}
+
+/* ===== Buttons ===== */
+.btn-action {
+  background: var(--primary-color, #f57c00);
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: var(--btn-radius, 6px);
+  border: none;
+  cursor: pointer;
+  transition: var(--transition, all 0.25s ease);
+  font-weight: 500;
+}
+
+.btn-action:hover {
+  background: var(--primary-600, #e66a00);
+}
+
+.btn-ghost {
+  background: transparent;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  padding: 8px 12px;
+  border-radius: var(--btn-radius, 6px);
+  cursor: pointer;
+  transition: var(--transition, all 0.25s ease);
+}
+
+.btn-ghost:hover {
+  background: rgba(0, 0, 0, 0.03);
+}
+
+/* ===== Tables ===== */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  padding: 10px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  text-align: left;
+}
+
+.table th {
+  font-weight: 600;
+  background: rgba(245, 124, 0, 0.05);
+  color: var(--primary-color, #f57c00);
+}
+
+.table tr:hover {
+  background: rgba(245, 124, 0, 0.04);
+}
+
+/* ===== Modal ===== */
+.modal {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(2, 6, 23, 0.35);
+  z-index: 1000;
+}
+
+.modal.hidden {
+  display: none;
+}
+
+.modal-content {
+  background: var(--surface, #fff);
+  width: 100%;
+  max-width: 780px;
+  border-radius: var(--card-radius, 10px);
+  padding: 18px;
+  box-shadow: var(--shadow, 0 4px 8px rgba(0,0,0,0.06));
+  position: relative;
+  animation: fadeIn 0.3s ease;
+}
+
+.close-button {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  font-size: 22px;
+  cursor: pointer;
+  color: #999;
+  transition: color 0.2s;
+}
+
+.close-button:hover {
+  color: var(--primary-color, #f57c00);
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* ===== Grid Helpers ===== */
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--gap, 16px);
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--gap, 16px);
+}
+
+/* ===== Toast Container ===== */
+#toast-container {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 1200;
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 8px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+  .container {
+    padding: 12px;
+  }
+}
+

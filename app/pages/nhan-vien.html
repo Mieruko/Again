@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nhân Viên - Cơm Hà Nội</title>
+    <link rel="stylesheet" href="../assets/css/_variables.css">
+    <link rel="stylesheet" href="../assets/css/global.css">
+    <link rel="stylesheet" href="../assets/css/navbar.css">
+    <link rel="stylesheet" href="../assets/css/nhan-vien.css">
+</head>
+
+<body>
+    <nav class="Navbar">
+        <div class="Navbar__logo">Cơm Hà Nội</div>
+        <ul class="Navbar__links">
+            <li class="Navbar__item"><a href="ban-an.html" class="Navbar__link">Bàn Ăn</a></li>
+            <li class="Navbar__item"><a href="thuc-don.html" class="Navbar__link">Thực Đơn</a></li>
+            <li class="Navbar__item"><a href="hoa-don.html" class="Navbar__link">Hóa Đơn</a></li>
+            <li class="Navbar__item"><a href="khach-hang.html" class="Navbar__link">Khách Hàng</a></li>
+            <li class="Navbar__item"><a href="nhan-vien.html" class="Navbar__link">Nhân Viên</a></li>
+            <li class="Navbar__item"><a href="bao-cao.html" class="Navbar__link">Báo Cáo</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Quản Lý Nhân Viên</h1>
+
+        <div id="employee-container">
+            <div class="employee-header">
+                <div>Tên nhân viên</div>
+                <div>Giới tính</div>
+                <div>Chức vụ</div>
+                <div>Ngày sinh</div>
+                <div>Địa chỉ / SĐT</div>
+                <div>Thao tác</div>
+            </div>
+            <div class="employee-list">
+                <!-- Danh sách nhân viên sẽ được hiển thị ở đây -->
+            </div>
+
+            <div class="employee-list">
+                <!-- Danh sách nhân viên sẽ được hiển thị ở đây -->
+            </div>
+            <!-- nút chức năng -->
+            <div class="employee-actions">
+                <button id="add-employee">Thêm Nhân Viên Mới</button>
+            </div>
+        </div>
+        <!-- Employee modal -->
+        <div id="employee-modal" class="modal"
+            style="display:none; position:fixed;left:0;top:0;right:0;bottom:0;background:rgba(0,0,0,0.4);align-items:center;justify-content:center;">
+            <div class="modal-content" style="background:#fff;padding:16px;border-radius:6px;min-width:320px;">
+                <h3 id="employee-modal-title">Thêm nhân viên</h3>
+                <form id="employee-form">
+                    <input type="hidden" id="employee-id">
+                    <div><label>Tên</label><br><input id="employee-name" required style="width:100%"></div>
+                    <div><label>Ngày sinh</label><br><input id="employee-dob" type="date" style="width:100%"></div>
+                    <div><label>Giới tính</label><br>
+                        <select id="employee-gender" style="width:100%">
+                            <option value="">-- chọn --</option>
+                            <option value="Nam">Nam</option>
+                            <option value="Nữ">Nữ</option>
+                            <option value="Khác">Khác</option>
+                        </select>
+                    </div>
+                    <div><label>Chức vụ</label><br><input id="employee-role" style="width:100%"></div>
+                    <div><label>Địa chỉ</label><br><input id="employee-address" style="width:100%"></div>
+                    <div><label>SĐT</label><br><input id="employee-phone" required style="width:100%"></div>
+                    <div><label>Username</label><br><input id="employee-username" required style="width:100%"></div>
+                    <div><label>Password</label><br><input id="employee-password" type="password" style="width:100%">
+                    </div>
+                    <div style="margin-top:8px;text-align:right">
+                        <button type="button" id="employee-cancel">Hủy</button>
+                        <button type="submit" id="employee-save">Lưu</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+</body>
+<script src="../assets/js/nhan-vien.js"></script>
+</body>
+
+</html>
