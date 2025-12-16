@@ -1,0 +1,57 @@
+.main-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.report-section {
+  background: #fff;
+  padding: 16px 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  margin-bottom: 32px;
+}
+
+.report-controls {
+  margin-bottom: 12px;
+}
+
+.report-controls select,
+.report-controls input,
+.report-controls button {
+  margin-left: 8px;
+  padding: 4px 8px;
+  font-size: 14px;
+}
+
+.report-table {
+  margin-top: 12px;
+}
+
+.chart-wrapper {
+  margin-top: 20px;
+}
+
+.report-actions {
+  text-align: center;
+  margin-top: 32px;
+}
+
+.report-actions button {
+  padding: 10px 20px;
+  border: none;
+  background: #007bff;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.report-actions button:hover {
+  background: #0056b3;
+}

@@ -1,0 +1,45 @@
+.gallery-section {
+  padding: 40px 0;
+  background-color: #f9f7f3; /* Màu nền nhẹ, có thể đổi theo tone site */
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 ảnh mỗi hàng */
+  gap: 24px;
+  max-width: 1000px; /* Giới hạn chiều rộng tổng thể */
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.gallery-grid a {
+  display: block;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-grid a:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.gallery-grid a:hover img {
+  transform: scale(1.08);
+}
+
+/* Responsive: khi màn hình nhỏ (điện thoại) thì chuyển thành 1 ảnh mỗi hàng */
+@media (max-width: 768px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}

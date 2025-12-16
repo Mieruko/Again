@@ -1,0 +1,291 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: #f9f4ef;
+  color: #3b2b1a;
+  line-height: 1.6;
+  padding-top: 80px; /* chừa chỗ cho navbar cố định */
+}
+
+/* ===== MAIN CONTENT ===== */
+main {
+  padding: 40px 8%;
+  text-align: center;
+}
+
+main h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #5b2b1a;
+  margin-bottom: 10px;
+}
+
+main p {
+  max-width: 750px;
+  margin: 0 auto 40px;
+  color: #5c4632;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* ===== BỐ CỤC POS ===== */
+.pos-layout {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.pos-left,
+.pos-right {
+  background-color: #fff8f2;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.pos-left {
+  flex: 2;
+}
+
+.pos-right {
+  flex: 1;
+  background-color: #fffefb;
+  border-left: 4px solid #e8d3b0;
+}
+
+/* ===== DANH SÁCH BÀN ĂN (GRID) ===== */
+#ban-an-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 cột cố định */
+  gap: 20px;
+  justify-items: center;
+  align-items: center;
+  margin-top: 30px;
+  padding: 20px;
+}
+
+
+/* ===== THẺ BÀN ĂN ===== */
+.ban-an-item {
+  background-color: #fff8f2;
+  border-radius: 12px;
+  width: 120px;
+  height: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  border: 2px solid #e8d3b0;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.12);
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+.ban-an-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.18);
+  border-color: #d6a25e;
+}
+
+.ban-an-item h3 {
+  color: #5b2b1a;
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.ban-an-item p {
+  color: #4a3a27;
+  font-size: 15px;
+  margin: 4px 0;
+}
+
+/* ===== MÀU THEO TRẠNG THÁI ===== */
+.ban-an-item[data-status="trống"] {
+  border-left: 6px solid #3bb54a;
+  background-color: #eefcf0;
+}
+
+.ban-an-item[data-status="đã đặt trước"],
+.ban-an-item[data-status="đã đặt"] {
+  border-left: 6px solid #f59e0b;
+  background-color: #fff8e1;
+}
+
+.ban-an-item[data-status="đang dùng"],
+.ban-an-item[data-status="đang sử dụng"] {
+  border-left: 6px solid #dc2626;
+  background-color: #fdeaea;
+}
+
+/* ===== PHẦN THÔNG TIN BÊN PHẢI ===== */
+#ban-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #5b2b1a;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.ban-info {
+  margin-top: 10px;
+  background: #fff;
+  padding: 12px 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 4px rgba(0,0,0,0.1);
+  line-height: 1.7;
+}
+
+.ban-info p {
+  font-size: 15px;
+  color: #3b2b1a;
+}
+
+.ban-actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.btn-action {
+  flex: 1;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: #8b4b27;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+
+.btn-action:hover {
+  background-color: #a45b34;
+}
+
+/* ===== BẢNG ĐƠN HÀNG ===== */
+#order-container {
+  margin-top: 25px;
+}
+
+#order-container h4 {
+  margin-bottom: 10px;
+  color: #5b2b1a;
+}
+
+#order-container table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#order-container th, 
+#order-container td {
+  padding: 8px;
+  border-bottom: 1px solid #e8d3b0;
+  text-align: center;
+  font-size: 14px;
+}
+
+#order-summary {
+  margin-top: 10px;
+  text-align: right;
+  font-weight: 600;
+}
+
+/* ===== NÚT CHUNG ===== */
+button {
+  background-color: #8b4b27;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #a45b34;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .pos-layout {
+    flex-direction: column;
+  }
+
+  main {
+    padding: 30px 5%;
+  }
+
+  .ban-an-item {
+    font-size: 14px;
+    width: 100px;
+    height: 80px;
+  }
+}
+
+.modal.hidden { display: none; }
+.modal {
+  position: fixed; top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.4);
+  display: flex; align-items: center; justify-content: center;
+}
+.modal-content {
+  background: white; padding: 20px; border-radius: 8px;
+  width: 400px; max-height: 80vh; overflow-y: auto;
+}
+.menu-item { display: flex; justify-content: space-between; margin-bottom: 8px; }
+.menu-item input { width: 60px; }
+
+/* ===== KHU VỰC CHỈNH TRẠNG THÁI ===== */
+#ban-info select {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 2px solid #d6a25e;
+  background-color: #fffaf3;
+  font-size: 15px;
+  color: #4a3a27;
+  margin-bottom: 12px;
+  transition: all 0.25s ease;
+  outline: none;
+}
+
+#ban-info select:focus {
+  border-color: #8b4b27;
+  background-color: #fff3e0;
+}
+
+/* Nút lưu trạng thái */
+#btn-save-status {
+  width: 100%;
+  background-color: #3b82f6;
+  border: none;
+  color: #fff;
+  font-size: 15px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+  transition: all 0.25s ease;
+}
+
+#btn-save-status:hover {
+  background-color: #2563eb;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+}
+
+#btn-save-status:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}

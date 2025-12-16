@@ -1,0 +1,104 @@
+/* Reset cơ bản */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: #f9f4ef;
+  color: #3b2b1a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* ====== Khung tổng ====== */
+.login-wrapper {
+  text-align: center;
+}
+
+/* Tiêu đề trên form */
+.login-title {
+  color: #5b2b1a;
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+/* ====== Khung form ====== */
+form {
+  background-color: #fffaf3;
+  border: 2px solid #d8b88a;
+  border-radius: 12px;
+  padding: 40px 50px;
+  box-shadow: 0 6px 15px rgba(91, 43, 26, 0.2);
+  width: 380px;
+  text-align: center;
+  margin: 0 auto;
+  animation: fadeIn 0.6s ease;
+}
+
+/* Label và input */
+label {
+  display: block;
+  text-align: left;
+  font-weight: 500;
+  color: #3b2b1a;
+  margin-top: 15px;
+  margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #c6a679;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus {
+  border-color: #5b2b1a;
+  box-shadow: 0 0 4px rgba(91, 43, 26, 0.3);
+}
+
+/* Nút login */
+input[type="submit"] {
+  width: 100%;
+  background-color: #5b2b1a;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.1s ease-in-out;
+  margin-top: 20px;
+}
+
+input[type="submit"]:hover {
+  background-color: #8b4b27;
+}
+
+input[type="submit"]:active {
+  transform: scale(0.98);
+}
+
+/* Hiệu ứng xuất hiện */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

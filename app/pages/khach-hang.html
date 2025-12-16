@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khách Hàng - Cơm Hà Nội</title>
+    <link rel="stylesheet" href="../assets/css/_variables.css">
+    <link rel="stylesheet" href="../assets/css/global.css">
+    <link rel="stylesheet" href="../assets/css/navbar.css">
+    <link rel="stylesheet" href="../assets/css/khach-hang.css">
+</head>
+
+<body>
+    <nav class="Navbar">
+        <div class="Navbar__logo">Cơm Hà Nội</div>
+        <ul class="Navbar__links">
+            <li class="Navbar__item"><a href="ban-an.html" class="Navbar__link">Bàn Ăn</a></li>
+            <li class="Navbar__item"><a href="thuc-don.html" class="Navbar__link">Thực Đơn</a></li>
+            <li class="Navbar__item"><a href="hoa-don.html" class="Navbar__link">Hóa Đơn</a></li>
+            <li class="Navbar__item"><a href="khach-hang.html" class="Navbar__link">Khách Hàng</a></li>
+            <li class="Navbar__item"><a href="nhan-vien.html" class="Navbar__link">Nhân Viên</a></li>
+            <li class="Navbar__item"><a href="bao-cao.html" class="Navbar__link">Báo Cáo</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Quản Lý Khách Hàng</h1>
+
+        <div id="customer-container">
+            <div class="customer-table">
+                <div class="customer-header">
+                    <div class="col name">Tên</div>
+                    <div class="col phone">SĐT</div>
+                    <div class="col email">Email</div>
+                    <div class="col type">Loại khách</div>
+                    <div class="col actions">Thao tác</div>
+                </div>
+                <div class="customer-list">
+                    <!-- Danh sách khách hàng render bằng JS -->
+                </div>
+            </div>
+
+            <!-- nút chức năng -->
+            <div class="customer-actions">
+                <button id="add-customer">Thêm Khách Hàng Mới</button>
+            </div>
+        </div>
+    </main>
+    <!-- Customer modal -->
+    <div id="customer-modal" class="modal"
+        style="display:none; position:fixed;left:0;top:0;right:0;bottom:0;background:rgba(0,0,0,0.4);align-items:center;justify-content:center;">
+        <div class="modal-content" style="background:#fff;padding:16px;border-radius:6px;min-width:320px;">
+            <h3 id="customer-modal-title">Thêm khách hàng</h3>
+            <form id="customer-form">
+                <input type="hidden" id="customer-id">
+                <div><label>Tên</label><br><input id="customer-name" required style="width:100%"></div>
+                <div><label>SĐT</label><br><input id="customer-phone" required style="width:100%"></div>
+                <div><label>Email</label><br><input id="customer-email" style="width:100%"></div>
+                <div><label>Loại khách</label><br>
+                    <select id="customer-type" style="width:100%">
+                        <option value="">-- chọn --</option>
+                        <option value="Thành viên">Thành viên</option>
+                        <option value="Khách lẻ">Khách lẻ</option>
+                        <option value="Khách VIP">Khách VIP</option>
+                    </select>
+                </div>
+                <div style="margin-top:8px;text-align:right">
+                    <button type="button" id="customer-cancel">Hủy</button>
+                    <button type="submit" id="customer-save">Lưu</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    <script src="../assets/js/khach-hang.js"></script>
+</body>
+
+</html>

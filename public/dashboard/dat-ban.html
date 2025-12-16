@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/nav-footer.css">
+    <link rel="stylesheet" href="../css/dat-ban.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="Navbar">
+        <div class="Navbar__logo">Cơm Hà Nội</div>
+        <ul class="Navbar__links">
+            <li class="Navbar__item"><a href="../index.html" class="Navbar__link">Trang chủ</a></li>
+            <li class="Navbar__item"><a href="../dashboard/thuc-don.html" class="Navbar__link">Thực Đơn</a></li>
+            <li class="Navbar__item"><a href="../dashboard/dat-ban.html" class="Navbar__link">Đặt Bàn</a></li>
+            <li class="Navbar__item"><a href="../dashboard/lien-he.html" class="Navbar__link">Liên hệ</a></li>
+            <li class="Navbar__item"><a href="../dashboard/dang-nhap.html" class="Navbar__link">Đăng Nhập</a></li>
+        </ul>
+    </nav>
+
+    <div class="page-content">
+        <section class="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h2>Đặt bàn</h2>
+                <p>Đặt bàn trước sẽ giúp quý khách lựa chọn được chỗ ngồi ưng ý và sự chuẩn bị chu đáo nhất.</p>
+            </div>
+        </section>
+
+        <section class="booking-section">
+            <div class="booking-container">
+                <form class="booking-form">
+                    <h3>Thời gian đặt bàn</h3>
+                    <label for="date">Thời gian:</label>
+                    <input type="datetime-local" id="time" name="time" required>
+
+                    <label for="address">Địa chỉ:</label>
+                    <input type="text" id="address" name="address" required>
+
+                    <label for="guests">Số lượng khách:</label>
+                    <input type="number" id="guests" name="guests" min="1" required>
+
+                    <h3>Thông tin liên hệ</h3>
+                    <label for="name">Họ và tên:</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="phone">Số điện thoại:</label>
+                    <input type="tel" id="phone" name="phone" required>
+                    
+                    <label for="note">Lưu ý:</label>
+                    <textarea id="note" name="note" rows="4" placeholder="Ghi chú thêm..."></textarea>
+
+                    <button type="submit">Đặt Bàn</button>
+                </form>
+            </div>
+        </section>
+
+        <script src="../js/login.js"></script>
+        <script src="../js/dat-ban.js"></script>
+
+        <section class = "note">
+            <div class="note-container">
+                <h3>Lưu ý khi đặt bàn</h3>
+                <ul>
+                    <li>Vui lòng đến đúng giờ đã đặt để đảm bảo chỗ ngồi.</li>
+                    <li>Nếu có thay đổi về số lượng khách hoặc hủy đặt bàn, vui lòng thông báo trước ít nhất 2 giờ.</li>
+                    <li>Chúng tôi sẽ cố gắng đáp ứng các yêu cầu đặc biệt nếu có thể.</li>
+                </ul>
+            </div>
+        </section>
+    </div>
+
+    <section class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Liên hệ với chúng tôi</h3>
+                <p>Cơ sở 1: 123 Đường ABC, Quận XYZ, Thành phố HCM</p>
+                <p>Điện thoại: (0123) 456-876</p>
+                <p>Cơ sở 2: 456 Đường DEF, Quận UVW, Thành phố HCM</p>
+                <p>Điện thoại: (0123) 456-789</p>
+                <p>Email: contact@comhanoi.com</p>
+            </div>
+            <div class="footer-col">
+                <h3>Giờ mở cửa</h3>
+                <p>Sáng: 10h - 14h<br>Chiều: 18h - 22h<br>Tất cả các ngày trong tuần</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Mạng xã hội</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>Copyright © 2025 <strong>Cơm Hà Nội – Cơm ngon tròn vị</strong>. All rights reserved.</p>
+            <p><a href="#">Bảo mật thông tin</a> | <a href="#">Liên hệ</a></p>
+        </div>
+    </section>
+
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Báo Cáo - Cơm Hà Nội</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="../assets/css/_variables.css">
+  <link rel="stylesheet" href="../assets/css/global.css">
+  <link rel="stylesheet" href="../assets/css/navbar.css">
+  <link rel="stylesheet" href="../assets/css/bao-cao.css">
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <nav class="Navbar">
+    <div class="Navbar__logo">Cơm Hà Nội</div>
+    <ul class="Navbar__links">
+      <li class="Navbar__item"><a href="ban-an.html" class="Navbar__link">Bàn Ăn</a></li>
+      <li class="Navbar__item"><a href="thuc-don.html" class="Navbar__link">Thực Đơn</a></li>
+      <li class="Navbar__item"><a href="hoa-don.html" class="Navbar__link">Hóa Đơn</a></li>
+      <li class="Navbar__item"><a href="khach-hang.html" class="Navbar__link">Khách Hàng</a></li>
+      <li class="Navbar__item"><a href="nhan-vien.html" class="Navbar__link">Nhân Viên</a></li>
+      <li class="Navbar__item"><a href="bao-cao.html" class="Navbar__link active">Báo Cáo</a></li>
+    </ul>
+  </nav>
+
+  <!-- MAIN -->
+  <main class="main-container">
+    <h1>📊 Báo Cáo Kinh Doanh</h1>
+
+    <div id="report-container">
+      <!-- BÁO CÁO DOANH THU -->
+      <section class="report-section">
+        <h2>📈 Doanh thu theo thời gian</h2>
+        <div class="report-controls">
+          <label for="revenue-period">Xem theo:</label>
+          <select id="revenue-period">
+            <option value="day">Ngày</option>
+            <option value="month">Tháng</option>
+          </select>
+          <button id="refresh-revenue">Tải doanh thu</button>
+        </div>
+
+        <div id="revenue-table" class="report-table"></div>
+
+        <div class="chart-wrapper">
+          <canvas id="revenueChart" height="100"></canvas>
+        </div>
+      </section>
+
+      <hr>
+
+      <!-- BÁO CÁO MÓN BÁN CHẠY -->
+      <section class="report-section">
+        <h2>🔥 Món ăn bán chạy</h2>
+        <div class="report-controls">
+          <label for="top-limit">Số lượng hiển thị:</label>
+          <input id="top-limit" type="number" value="10" min="1" style="width:80px">
+          <button id="refresh-top">Tải danh sách</button>
+        </div>
+
+        <div id="top-table" class="report-table"></div>
+
+        <div class="chart-wrapper">
+          <canvas id="topDishChart" height="200"></canvas>
+        </div>
+      </section>
+
+      <!-- NÚT CHỨC NĂNG -->
+      <div class="report-actions">
+        <button id="generate-report">Tạo Báo Cáo Mới</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- JS -->
+  <script src="../assets/js/bao-cao.js"></script>
+</body>
+</html>
